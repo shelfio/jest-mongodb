@@ -6,7 +6,6 @@ export default [
     ignores: [
       '.idea/',
       '.pnpm-store/',
-      '.serverless/',
       'coverage/',
       'draft.js',
       'lib/',
