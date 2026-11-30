@@ -1,4 +1,3 @@
-/* eslint-disable multiline-ternary */
 import {writeFileSync} from 'fs';
 import {join} from 'path';
 import {MongoMemoryReplSet, MongoMemoryServer} from 'mongodb-memory-server';
