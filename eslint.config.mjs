@@ -1,17 +1,12 @@
-import rules from '@shelf/eslint-config/typescript-no-prettier.js';
+import rules from '@shelf/eslint-config/typescript.js';
 
 export default [
   ...rules,
   {
-    rules: {
-      '@typescript-eslint/no-var-requires': 'off',
-    },
-  },
-  {files: ['**/*.js', '**/*.jsx', '**/*.ts', '**/*.tsx', '**/*.json']},
-  {
     ignores: [
       '.idea/',
       '.pnpm-store/',
+      '.serverless/',
       'coverage/',
       'draft.js',
       'lib/',
