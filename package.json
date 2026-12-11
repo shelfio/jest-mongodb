@@ -52,7 +52,7 @@
     "jest-environment-node": "30.4.1",
     "knip": "6.38.0",
     "lint-staged": "16.2.7",
-    "mongodb": "7.0.0",
+    "mongodb": "7.9.0",
     "oxfmt": "0.70.0",
     "typescript": "7.0.2"
   },
